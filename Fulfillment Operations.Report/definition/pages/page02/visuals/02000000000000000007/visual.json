@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "02000000000000000007",
+  "position": {
+    "x": 956,
+    "y": 130,
+    "z": 7000,
+    "width": 296,
+    "height": 100,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "card",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_OrderLines"
+                    }
+                  },
+                  "Property": "Avg Pack Seconds"
+                }
+              },
+              "queryRef": "Fact_OrderLines.Avg Pack Seconds",
+              "nativeQueryRef": "Avg Pack Seconds"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Avg Pack Seconds'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+﻿EmployeeKey,EmployeeID,FirstName,LastName,Department,Role,FulfillmentCenterKey,HireDate,ShiftType,HourlyRate_USD
+1,EMP-5001,Sam,Garcia,Problem Solve,Loss Prevention,2,2021-08-31,Weekend,24.27
+2,EMP-5002,Morgan,White,Receiving,Process Assistant,1,2021-09-12,Day,29.77
+3,EMP-5003,Riley,Davis,Ship Dock,Process Assistant,5,2024-07-10,Night,23.42
+4,EMP-5004,Quinn,Jackson,Pick,Process Assistant,1,2021-01-07,Day,23.27
+5,EMP-5005,Riley,Johnson,Pack,Process Assistant,5,2020-04-09,Day,30.4
+6,EMP-5006,Alex,Harris,Stow,Loss Prevention,1,2020-04-05,Weekend,30.16
+7,EMP-5007,Avery,Harris,Pick,Associate,2,2022-08-12,Day,30.09
+8,EMP-5008,Robin,Brown,Stow,Area Manager,2,2020-02-27,Day,21.51
+9,EMP-5009,Pat,Brown,Stow,Area Manager,6,2019-11-29,Day,31.55
+10,EMP-5010,Blake,Davis,Pick,Area Manager,3,2024-08-08,Day,30.34
+11,EMP-5011,Sam,Nguyen,Stow,Associate,3,2021-05-31,Night,23.17
+12,EMP-5012,Blake,Patel,Pack,Loss Prevention,3,2019-09-18,Weekend,21.07
+13,EMP-5013,Lee,Nguyen,Problem Solve,Process Assistant,1,2022-09-19,Night,19.44
+14,EMP-5014,Alex,Jackson,Pick,Associate,6,2020-09-20,Night,25.35
+15,EMP-5015,Alex,Davis,Pack,Area Manager,6,2021-08-25,Day,21.09
+16,EMP-5016,Avery,Thomas,Pack,Area Manager,6,2022-06-25,Weekend,29.76
+17,EMP-5017,Quinn,Davis,Pick,Area Manager,3,2022-02-24,Night,24.47
+18,EMP-5018,Kelly,Harris,Ship Dock,Process Assistant,2,2021-01-23,Day,22.33
+19,EMP-5019,Alex,Patel,Problem Solve,Process Assistant,6,2020-12-26,Night,21.53
+20,EMP-5020,Jordan,Nguyen,Stow,Process Assistant,2,2022-02-03,Weekend,29.97
+21,EMP-5021,Lee,Jackson,Pack,Process Assistant,1,2020-09-23,Weekend,23.68
+22,EMP-5022,Riley,Jackson,Stow,Associate,4,2019-10-02,Day,29.01
+23,EMP-5023,Blake,Martinez,Stow,Associate,2,2021-08-19,Day,30.89
+24,EMP-5024,Riley,Harris,Pack,Loss Prevention,1,2021-01-05,Weekend,31.84
+25,EMP-5025,Robin,Thomas,Pick,Loss Prevention,5,2020-02-06,Weekend,24.52
+26,EMP-5026,Kelly,Martinez,Problem Solve,Area Manager,2,2020-07-17,Day,29.84
+27,EMP-5027,Kelly,Jackson,Ship Dock,Process Assistant,3,2023-03-21,Night,19.55
+28,EMP-5028,Sam,Brown,Stow,Area Manager,3,2019-10-02,Weekend,19.59
+29,EMP-5029,Pat,White,Stow,Process Assistant,2,2020-10-18,Day,19.37
+30,EMP-5030,Robin,Davis,Pick,Associate,4,2023-08-07,Night,23.76
+31,EMP-5031,Jordan,Clark,Problem Solve,Loss Prevention,5,2022-01-31,Day,31.23
+32,EMP-5032,Lee,Anderson,Pack,Process Assistant,3,2022-01-08,Day,22.18
+33,EMP-5033,Pat,Brown,Receiving,Loss Prevention,4,2020-09-11,Day,29.85
+34,EMP-5034,Jordan,Davis,Ship Dock,Associate,2,2024-04-15,Weekend,24.29
+35,EMP-5035,Taylor,Williams,Stow,Loss Prevention,4,2022-12-03,Day,24.64

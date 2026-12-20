@@ -1,0 +1,88 @@
+table Dim_Date
+	dataCategory: Time
+
+	column 'DateKey'
+		dataType: int64
+		sourceColumn: DateKey
+		summarizeBy: none
+		isKey
+		formatString: 0
+
+	column 'FullDate'
+		dataType: dateTime
+		sourceColumn: FullDate
+		summarizeBy: none
+		formatString: yyyy-mm-dd
+
+	column 'Year'
+		dataType: int64
+		sourceColumn: Year
+		summarizeBy: none
+
+	column 'Quarter'
+		dataType: int64
+		sourceColumn: Quarter
+		summarizeBy: none
+
+	column 'Month'
+		dataType: int64
+		sourceColumn: Month
+		summarizeBy: none
+
+	column 'MonthName'
+		dataType: string
+		sourceColumn: MonthName
+		summarizeBy: none
+
+	column 'WeekOfYear'
+		dataType: int64
+		sourceColumn: WeekOfYear
+		summarizeBy: none
+
+	column 'DayOfMonth'
+		dataType: int64
+		sourceColumn: DayOfMonth
+		summarizeBy: none
+
+	column 'DayOfWeek'
+		dataType: int64
+		sourceColumn: DayOfWeek
+		summarizeBy: none
+
+	column 'DayName'
+		dataType: string
+		sourceColumn: DayName
+		summarizeBy: none
+
+	column 'IsWeekend'
+		dataType: boolean
+		sourceColumn: IsWeekend
+		summarizeBy: none
+
+	column 'FiscalYear'
+		dataType: int64
+		sourceColumn: FiscalYear
+		summarizeBy: none
+
+	column 'YearMonth'
+		dataType: string
+		sourceColumn: YearMonth
+		summarizeBy: none
+		sortByColumn: YearMonthSort
+
+	column 'YearMonthSort'
+		dataType: int64
+		sourceColumn: YearMonthSort
+		summarizeBy: none
+		isHidden
+
+	partition Dim_Date = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(SourceFolder & "\Dim_Date.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Nulls = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				Typed = Table.TransformColumnTypes(Nulls, {{"DateKey", Int64.Type}, {"FullDate", type date}, {"Year", Int64.Type}, {"Quarter", Int64.Type}, {"Month", Int64.Type}, {"MonthName", type text}, {"WeekOfYear", Int64.Type}, {"DayOfMonth", Int64.Type}, {"DayOfWeek", Int64.Type}, {"DayName", type text}, {"IsWeekend", type logical}, {"FiscalYear", Int64.Type}, {"YearMonth", type text}, {"YearMonthSort", Int64.Type}}, "en-US")
+			in
+				Typed

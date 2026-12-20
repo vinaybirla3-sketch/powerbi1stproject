@@ -1,0 +1,80 @@
+table Fact_Returns
+
+	column 'ReturnKey'
+		dataType: int64
+		sourceColumn: ReturnKey
+		summarizeBy: none
+		isHidden
+
+	column 'DateKey'
+		dataType: int64
+		sourceColumn: DateKey
+		summarizeBy: none
+		formatString: 0
+		isHidden
+
+	column 'OriginalOrderLineKey'
+		dataType: int64
+		sourceColumn: OriginalOrderLineKey
+		summarizeBy: none
+		isHidden
+
+	column 'FulfillmentCenterKey'
+		dataType: int64
+		sourceColumn: FulfillmentCenterKey
+		summarizeBy: none
+		isHidden
+
+	column 'ProductKey'
+		dataType: int64
+		sourceColumn: ProductKey
+		summarizeBy: none
+		isHidden
+
+	column 'QuantityReturned'
+		dataType: int64
+		sourceColumn: QuantityReturned
+		summarizeBy: none
+
+	column 'Refund_USD'
+		dataType: double
+		sourceColumn: Refund_USD
+		summarizeBy: none
+
+	column 'ReturnReason'
+		dataType: string
+		sourceColumn: ReturnReason
+		summarizeBy: none
+
+	column 'Disposition'
+		dataType: string
+		sourceColumn: Disposition
+		summarizeBy: none
+
+	column 'ProcessingMinutes'
+		dataType: int64
+		sourceColumn: ProcessingMinutes
+		summarizeBy: none
+
+	measure 'Units Returned' = SUM(Fact_Returns[QuantityReturned])
+		formatString: #,##0
+
+	measure 'Refund Amount' = SUM(Fact_Returns[Refund_USD])
+		formatString: $#,##0.00
+
+	measure 'Return Records' = COUNTROWS(Fact_Returns)
+		formatString: #,##0
+
+	measure 'Avg Return Minutes' = AVERAGE(Fact_Returns[ProcessingMinutes])
+		formatString: #,##0.0
+
+	partition Fact_Returns = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(SourceFolder & "\Fact_Returns.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Nulls = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				Typed = Table.TransformColumnTypes(Nulls, {{"ReturnKey", Int64.Type}, {"DateKey", Int64.Type}, {"OriginalOrderLineKey", Int64.Type}, {"FulfillmentCenterKey", Int64.Type}, {"ProductKey", Int64.Type}, {"QuantityReturned", Int64.Type}, {"Refund_USD", type number}, {"ReturnReason", type text}, {"Disposition", type text}, {"ProcessingMinutes", Int64.Type}}, "en-US")
+			in
+				Typed

@@ -1,0 +1,121 @@
+table Fact_OrderLines
+
+	column 'OrderLineKey'
+		dataType: int64
+		sourceColumn: OrderLineKey
+		summarizeBy: none
+		isHidden
+
+	column 'OrderID'
+		dataType: string
+		sourceColumn: OrderID
+		summarizeBy: none
+
+	column 'DateKey'
+		dataType: int64
+		sourceColumn: DateKey
+		summarizeBy: none
+		formatString: 0
+		isHidden
+
+	column 'FulfillmentCenterKey'
+		dataType: int64
+		sourceColumn: FulfillmentCenterKey
+		summarizeBy: none
+		isHidden
+
+	column 'ProductKey'
+		dataType: int64
+		sourceColumn: ProductKey
+		summarizeBy: none
+		isHidden
+
+	column 'PickerEmployeeKey'
+		dataType: int64
+		sourceColumn: PickerEmployeeKey
+		summarizeBy: none
+		isHidden
+
+	column 'QuantityOrdered'
+		dataType: int64
+		sourceColumn: QuantityOrdered
+		summarizeBy: none
+
+	column 'QuantityShipped'
+		dataType: int64
+		sourceColumn: QuantityShipped
+		summarizeBy: none
+
+	column 'UnitPrice_USD'
+		dataType: double
+		sourceColumn: UnitPrice_USD
+		summarizeBy: none
+
+	column 'Discount_USD'
+		dataType: double
+		sourceColumn: Discount_USD
+		summarizeBy: none
+
+	column 'LineRevenue_USD'
+		dataType: double
+		sourceColumn: LineRevenue_USD
+		summarizeBy: none
+
+	column 'PickTime_Seconds'
+		dataType: int64
+		sourceColumn: PickTime_Seconds
+		summarizeBy: none
+
+	column 'PackTime_Seconds'
+		dataType: int64
+		sourceColumn: PackTime_Seconds
+		summarizeBy: none
+
+	column 'ShipMethod'
+		dataType: string
+		sourceColumn: ShipMethod
+		summarizeBy: none
+
+	column 'Carrier'
+		dataType: string
+		sourceColumn: Carrier
+		summarizeBy: none
+
+	column 'OrderStatus'
+		dataType: string
+		sourceColumn: OrderStatus
+		summarizeBy: none
+
+	column 'PrimeOrder'
+		dataType: boolean
+		sourceColumn: PrimeOrder
+		summarizeBy: none
+
+	measure 'Shipped Revenue' = CALCULATE(SUM(Fact_OrderLines[LineRevenue_USD]), Fact_OrderLines[OrderStatus] = "Shipped")
+		formatString: $#,##0.00
+
+	measure 'Shipped Orders' = CALCULATE(DISTINCTCOUNT(Fact_OrderLines[OrderID]), Fact_OrderLines[OrderStatus] = "Shipped")
+		formatString: #,##0
+
+	measure 'Units Shipped' = SUM(Fact_OrderLines[QuantityShipped])
+		formatString: #,##0
+
+	measure 'Cancelled Lines' = CALCULATE(COUNTROWS(Fact_OrderLines), Fact_OrderLines[OrderStatus] = "Cancelled")
+		formatString: #,##0
+
+	measure 'Avg Pick Seconds' = CALCULATE(AVERAGE(Fact_OrderLines[PickTime_Seconds]), Fact_OrderLines[OrderStatus] = "Shipped")
+		formatString: #,##0.0
+
+	measure 'Avg Pack Seconds' = CALCULATE(AVERAGE(Fact_OrderLines[PackTime_Seconds]), Fact_OrderLines[OrderStatus] = "Shipped")
+		formatString: #,##0.0
+
+	partition Fact_OrderLines = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(SourceFolder & "\Fact_OrderLines.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Nulls = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				Typed = Table.TransformColumnTypes(Nulls, {{"OrderLineKey", Int64.Type}, {"OrderID", type text}, {"DateKey", Int64.Type}, {"FulfillmentCenterKey", Int64.Type}, {"ProductKey", Int64.Type}, {"PickerEmployeeKey", Int64.Type}, {"QuantityOrdered", Int64.Type}, {"QuantityShipped", Int64.Type}, {"UnitPrice_USD", type number}, {"Discount_USD", type number}, {"LineRevenue_USD", type number}, {"PickTime_Seconds", Int64.Type}, {"PackTime_Seconds", Int64.Type}, {"ShipMethod", type text}, {"Carrier", type text}, {"OrderStatus", type text}, {"PrimeOrder", type logical}}, "en-US")
+			in
+				Typed

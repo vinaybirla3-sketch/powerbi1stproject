@@ -1,0 +1,64 @@
+table Dim_Employee
+
+	column 'EmployeeKey'
+		dataType: int64
+		sourceColumn: EmployeeKey
+		summarizeBy: none
+		isKey
+
+	column 'EmployeeID'
+		dataType: string
+		sourceColumn: EmployeeID
+		summarizeBy: none
+
+	column 'FirstName'
+		dataType: string
+		sourceColumn: FirstName
+		summarizeBy: none
+
+	column 'LastName'
+		dataType: string
+		sourceColumn: LastName
+		summarizeBy: none
+
+	column 'Department'
+		dataType: string
+		sourceColumn: Department
+		summarizeBy: none
+
+	column 'Role'
+		dataType: string
+		sourceColumn: Role
+		summarizeBy: none
+
+	column 'FulfillmentCenterKey'
+		dataType: int64
+		sourceColumn: FulfillmentCenterKey
+		summarizeBy: none
+
+	column 'HireDate'
+		dataType: dateTime
+		sourceColumn: HireDate
+		summarizeBy: none
+		formatString: yyyy-mm-dd
+
+	column 'ShiftType'
+		dataType: string
+		sourceColumn: ShiftType
+		summarizeBy: none
+
+	column 'HourlyRate_USD'
+		dataType: double
+		sourceColumn: HourlyRate_USD
+		summarizeBy: none
+
+	partition Dim_Employee = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(SourceFolder & "\Dim_Employee.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				Nulls = Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, Table.ColumnNames(Headers)),
+				Typed = Table.TransformColumnTypes(Nulls, {{"EmployeeKey", Int64.Type}, {"EmployeeID", type text}, {"FirstName", type text}, {"LastName", type text}, {"Department", type text}, {"Role", type text}, {"FulfillmentCenterKey", Int64.Type}, {"HireDate", type date}, {"ShiftType", type text}, {"HourlyRate_USD", type number}}, "en-US")
+			in
+				Typed

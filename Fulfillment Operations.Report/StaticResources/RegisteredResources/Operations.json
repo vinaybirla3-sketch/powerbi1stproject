@@ -1,0 +1,17 @@
+{
+  "name": "Operations",
+  "dataColors": [
+    "#146C94",
+    "#1D7874",
+    "#E09F3E",
+    "#6B5B95",
+    "#C8553D",
+    "#56876D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#17365D",
+  "tableAccent": "#146C94",
+  "good": "#1D7874",
+  "neutral": "#E09F3E",
+  "bad": "#C8553D"
+}

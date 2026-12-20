@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "01000000000000000009",
+  "position": {
+    "x": 645,
+    "y": 245,
+    "z": 9000,
+    "width": 610,
+    "height": 220,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_FulfillmentCenter"
+                    }
+                  },
+                  "Property": "FC_Code"
+                }
+              },
+              "queryRef": "Dim_FulfillmentCenter.FC_Code",
+              "nativeQueryRef": "FC_Code"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_OrderLines"
+                    }
+                  },
+                  "Property": "Units Shipped"
+                }
+              },
+              "queryRef": "Fact_OrderLines.Units Shipped",
+              "nativeQueryRef": "Units Shipped"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Units shipped by center'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+﻿ProductKey,ASIN,SKU,ProductName,Category,SizeTier,UnitWeight_Lbs,UnitCost_USD,ListPrice_USD,IsHazmat,IsFragile,SupplierID
+1,B039345092,AMZ-SKU-10001,Amazon Sample Item 1 — Electronics,Electronics,Small,0.73,6.49,11.69,False,True,SUP-1004
+2,B089089901,AMZ-SKU-10002,Amazon Sample Item 2 — Health,Health & Personal Care,Small,0.66,28.79,57.64,False,False,SUP-1003
+3,B030868105,AMZ-SKU-10003,Amazon Sample Item 3 — Health,Health & Personal Care,Small,0.64,42.81,82.31,False,False,SUP-1002
+4,B058181396,AMZ-SKU-10004,Amazon Sample Item 4 — Home,Home & Kitchen,Medium,1.47,47.45,85.54,False,False,SUP-1001
+5,B060806024,AMZ-SKU-10005,Amazon Sample Item 5 — Grocery,Grocery,Perishable,1.68,65.74,103.2,True,True,SUP-1006
+6,B016150444,AMZ-SKU-10006,Amazon Sample Item 6 — Toys,Toys & Games,Small,0.68,85.43,164.86,False,False,SUP-1002
+7,B061019678,AMZ-SKU-10007,Amazon Sample Item 7 — Toys,Toys & Games,Small,0.56,104.38,190.68,False,False,SUP-1006
+8,B038119557,AMZ-SKU-10008,Amazon Sample Item 8 — Sports,Sports & Outdoors,Medium,1.7,46.31,86.89,False,False,SUP-1002
+9,B042857966,AMZ-SKU-10009,Amazon Sample Item 9 — Sports,Sports & Outdoors,Medium,1.32,65.49,107.05,False,False,SUP-1004
+10,B017507864,AMZ-SKU-10010,Amazon Sample Item 10 — Apparel,Apparel,Small,0.46,101.61,139.62,False,False,SUP-1006
+11,B038317637,AMZ-SKU-10011,Amazon Sample Item 11 — Health,Health & Personal Care,Small,0.88,34.33,60.95,False,False,SUP-1006
+12,B063100814,AMZ-SKU-10012,Amazon Sample Item 12 — Toys,Toys & Games,Small,0.75,79.69,146.0,False,False,SUP-1003
+13,B085345555,AMZ-SKU-10013,Amazon Sample Item 13 — Books,Books,Small,0.43,19.34,36.94,False,False,SUP-1007
+14,B028566572,AMZ-SKU-10014,Amazon Sample Item 14 — Health,Health & Personal Care,Small,0.74,45.35,64.31,False,False,SUP-1001
+15,B031472420,AMZ-SKU-10015,Amazon Sample Item 15 — Home,Home & Kitchen,Medium,1.44,20.88,34.8,False,False,SUP-1002
+16,B072820592,AMZ-SKU-10016,Amazon Sample Item 16 — Health,Health & Personal Care,Small,0.75,47.65,99.03,False,False,SUP-1001
+17,B082070937,AMZ-SKU-10017,Amazon Sample Item 17 — Home,Home & Kitchen,Medium,1.41,82.76,159.43,False,False,SUP-1006
+18,B031227574,AMZ-SKU-10018,Amazon Sample Item 18 — Home,Home & Kitchen,Medium,1.23,37.34,77.12,False,False,SUP-1005
+19,B024282218,AMZ-SKU-10019,Amazon Sample Item 19 — Sports,Sports & Outdoors,Medium,1.85,62.4,98.21,False,False,SUP-1004
+20,B031682744,AMZ-SKU-10020,Amazon Sample Item 20 — Sports,Sports & Outdoors,Medium,1.6,46.75,90.41,False,False,SUP-1001
+21,B025014631,AMZ-SKU-10021,Amazon Sample Item 21 — Apparel,Apparel,Small,0.63,60.17,120.88,False,False,SUP-1005
+22,B086149359,AMZ-SKU-10022,Amazon Sample Item 22 — Toys,Toys & Games,Small,0.76,9.78,13.83,False,False,SUP-1008
+23,B081498611,AMZ-SKU-10023,Amazon Sample Item 23 — Home,Home & Kitchen,Medium,1.42,117.42,169.82,False,False,SUP-1008
+24,B091415657,AMZ-SKU-10024,Amazon Sample Item 24 — Sports,Sports & Outdoors,Medium,1.52,34.01,51.32,False,False,SUP-1004
+25,B097225156,AMZ-SKU-10025,Amazon Sample Item 25 — Books,Books,Small,0.39,49.68,100.59,False,False,SUP-1008
+26,B018593410,AMZ-SKU-10026,Amazon Sample Item 26 — Home,Home & Kitchen,Medium,1.16,32.0,57.32,False,False,SUP-1004
+27,B094705205,AMZ-SKU-10027,Amazon Sample Item 27 — Toys,Toys & Games,Small,0.5,3.84,5.38,False,False,SUP-1001
+28,B041944441,AMZ-SKU-10028,Amazon Sample Item 28 — Apparel,Apparel,Small,0.47,11.29,19.35,False,False,SUP-1003
+29,B073481353,AMZ-SKU-10029,Amazon Sample Item 29 — Grocery,Grocery,Perishable,2.41,31.43,46.92,True,True,SUP-1002
+30,B065177213,AMZ-SKU-10030,Amazon Sample Item 30 — Health,Health & Personal Care,Small,0.72,44.45,84.31,False,False,SUP-1002
+31,B055540424,AMZ-SKU-10031,Amazon Sample Item 31 — Electronics,Electronics,Small,0.96,50.11,71.76,False,True,SUP-1004
+32,B028814949,AMZ-SKU-10032,Amazon Sample Item 32 — Toys,Toys & Games,Small,0.61,65.75,102.5,False,False,SUP-1004
+33,B083863413,AMZ-SKU-10033,Amazon Sample Item 33 — Home,Home & Kitchen,Medium,1.02,54.85,100.88,False,False,SUP-1001
+34,B041726318,AMZ-SKU-10034,Amazon Sample Item 34 — Home,Home & Kitchen,Medium,1.06,111.38,190.93,False,False,SUP-1004
+35,B032097220,AMZ-SKU-10035,Amazon Sample Item 35 — Health,Health & Personal Care,Small,0.69,108.59,226.84,False,False,SUP-1005
+36,B084593961,AMZ-SKU-10036,Amazon Sample Item 36 — Grocery,Grocery,Perishable,2.26,36.37,62.37,True,True,SUP-1004
+37,B017849494,AMZ-SKU-10037,Amazon Sample Item 37 — Books,Books,Small,0.44,28.47,50.01,False,False,SUP-1006
+38,B073993471,AMZ-SKU-10038,Amazon Sample Item 38 — Electronics,Electronics,Small,0.84,8.87,17.65,False,True,SUP-1003
+39,B020752378,AMZ-SKU-10039,Amazon Sample Item 39 — Electronics,Electronics,Small,0.98,115.41,161.73,False,True,SUP-1002
+40,B086460539,AMZ-SKU-10040,Amazon Sample Item 40 — Toys,Toys & Games,Small,0.55,50.24,90.23,False,False,SUP-1002
+41,B085863473,AMZ-SKU-10041,Amazon Sample Item 41 — Health,Health & Personal Care,Small,0.74,79.91,163.9,False,False,SUP-1004
+42,B063121477,AMZ-SKU-10042,Amazon Sample Item 42 — Apparel,Apparel,Small,0.43,30.93,56.73,False,False,SUP-1008
+43,B019736572,AMZ-SKU-10043,Amazon Sample Item 43 — Apparel,Apparel,Small,0.4,111.7,202.83,False,False,SUP-1002
+44,B077898694,AMZ-SKU-10044,Amazon Sample Item 44 — Home,Home & Kitchen,Medium,1.12,65.9,135.09,False,False,SUP-1002
+45,B031172421,AMZ-SKU-10045,Amazon Sample Item 45 — Toys,Toys & Games,Small,0.61,46.23,81.25,False,False,SUP-1005
+46,B084437458,AMZ-SKU-10046,Amazon Sample Item 46 — Electronics,Electronics,Small,0.76,81.14,149.91,False,True,SUP-1003
+47,B024366125,AMZ-SKU-10047,Amazon Sample Item 47 — Books,Books,Small,0.47,16.51,24.21,False,False,SUP-1005
+48,B037326368,AMZ-SKU-10048,Amazon Sample Item 48 — Toys,Toys & Games,Small,0.69,86.96,173.02,False,False,SUP-1008

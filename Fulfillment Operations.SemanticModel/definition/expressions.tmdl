@@ -1,0 +1,3 @@
+expression SourceFolder = "C:\Users\HP\.gemini\antigravity\scratch\maa-bhagwati-beej-bhandar\PowerBI_Operations_Ready\SourceData" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+	annotation PBI_ResultType = Text

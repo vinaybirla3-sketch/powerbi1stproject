@@ -1,0 +1,7 @@
+﻿FulfillmentCenterKey,FC_ID,FC_Code,FC_Name,Region,City,State,Country,TimeZone,BuildingType,SqFt_Thousands,OpenedYear,RoboticsEnabled
+1,FC-PHX7,PHX7,Amazon Fulfillment Center Phoenix,US-West,Phoenix,AZ,USA,America/Phoenix,Sortable,1177,2015,True
+2,FC-RNO7,RNO7,Amazon Fulfillment Center Reno,US-West,Reno,NV,USA,America/Los_Angeles,Non-Sortable,862,2018,False
+3,FC-DFW7,DFW7,Amazon Fulfillment Center Dallas,US-South,Dallas,TX,USA,America/Chicago,AR sortable,975,2017,True
+4,FC-ATL7,ATL7,Amazon Fulfillment Center Atlanta,US-South,Atlanta,GA,USA,America/New_York,Cross-dock,921,2015,False
+5,FC-IND7,IND7,Amazon Fulfillment Center Indianapolis,US-Midwest,Indianapolis,IN,USA,America/Indiana/Indianapolis,Sortable,1196,2022,True
+6,FC-ABE7,ABE7,Amazon Fulfillment Center Harrisburg,US-Northeast,Harrisburg,PA,USA,America/New_York,Non-Sortable,894,2020,False

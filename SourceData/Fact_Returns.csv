@@ -1,0 +1,321 @@
+﻿ReturnKey,DateKey,OriginalOrderLineKey,FulfillmentCenterKey,ProductKey,QuantityReturned,Refund_USD,ReturnReason,Disposition,ProcessingMinutes
+1,20250129,1369,1,3,1,70.94,Customer changed mind,Restock,42
+2,20250128,678,3,23,1,162.91,Damaged in warehouse,Liquidate,44
+3,20250223,123,4,3,1,75.92,Wrong item picked,Vendor Return,14
+4,20250211,1026,4,44,1,115.83,Late delivery,Restock,43
+5,20250202,318,5,14,1,61.36,Damaged in warehouse,Vendor Return,43
+6,20250210,595,6,46,1,134.92,Damaged in warehouse,Restock,41
+7,20250406,1884,6,10,1,130.14,Late delivery,Restock,14
+8,20250208,1355,4,9,1,102.94,Wrong item picked,Restock,22
+9,20250311,225,3,19,1,89.36,Defective product,Restock,20
+10,20250209,816,4,6,1,145.74,Late delivery,Liquidate,12
+11,20250308,539,3,27,1,5.37,Late delivery,Restock,36
+12,20250319,2344,1,16,1,86.14,Damaged in warehouse,Liquidate,23
+13,20250331,2272,1,33,1,96.26,Defective product,Vendor Return,32
+14,20250312,1983,2,27,1,5.06,Late delivery,Restock,11
+15,20250112,420,5,43,1,177.16,Late delivery,Restock,36
+16,20250305,168,5,34,1,178.93,Late delivery,Restock,25
+17,20250130,684,1,19,1,87.43,Damaged in warehouse,Restock,39
+18,20250129,56,2,2,1,57.51,Late delivery,Dispose,45
+19,20250309,527,5,44,1,118.28,Late delivery,Restock,11
+20,20250110,1755,4,45,1,71.22,Damaged in warehouse,Dispose,44
+21,20250219,1870,3,32,1,98.71,Late delivery,Restock,29
+22,20250301,2421,4,12,1,131.17,Damaged in warehouse,Dispose,25
+23,20250220,1147,6,27,1,4.75,Damaged in warehouse,Restock,35
+24,20250311,311,2,2,1,53.2,Damaged in warehouse,Restock,12
+25,20250218,1850,1,17,1,136.88,Wrong item picked,Dispose,20
+26,20250201,651,4,7,1,172.21,Customer changed mind,Restock,23
+27,20250130,137,3,7,1,174.28,Wrong item picked,Liquidate,30
+28,20250219,432,6,33,1,91.39,Late delivery,Restock,16
+29,20250320,1062,2,36,1,58.96,Defective product,Dispose,19
+30,20250308,1800,4,2,1,51.63,Customer changed mind,Vendor Return,29
+31,20250406,980,1,35,1,221.94,Damaged in warehouse,Vendor Return,26
+32,20250413,1091,3,47,1,23.6,Late delivery,Dispose,24
+33,20250319,1244,4,32,1,98.39,Late delivery,Vendor Return,44
+34,20250106,1048,5,27,1,4.77,Damaged in warehouse,Liquidate,15
+35,20250130,2537,2,12,1,145.36,Late delivery,Restock,27
+36,20250407,354,5,46,1,131.48,Late delivery,Restock,12
+37,20250114,2490,2,30,1,82.11,Defective product,Restock,34
+38,20250205,1602,3,41,1,152.38,Wrong item picked,Restock,15
+39,20250320,541,3,26,1,56.41,Damaged in warehouse,Dispose,32
+40,20250306,37,1,37,1,49.46,Wrong item picked,Restock,13
+41,20250127,1198,6,9,1,106.18,Damaged in warehouse,Dispose,30
+42,20250317,2010,5,37,1,45.87,Damaged in warehouse,Dispose,23
+43,20250128,1532,3,41,1,159.56,Wrong item picked,Liquidate,33
+44,20250422,1513,1,39,1,148.45,Late delivery,Restock,40
+45,20250329,544,1,25,1,87.42,Damaged in warehouse,Dispose,17
+46,20250122,1568,1,13,1,35.39,Wrong item picked,Dispose,18
+47,20250202,2094,5,18,1,76.96,Late delivery,Dispose,25
+48,20250402,2305,2,19,1,84.68,Customer changed mind,Restock,37
+49,20250307,1958,3,42,1,53.37,Defective product,Liquidate,26
+50,20250123,1634,1,9,1,93.23,Wrong item picked,Restock,15
+51,20250201,1676,5,7,1,167.87,Defective product,Restock,13
+52,20250301,2449,3,27,1,5.28,Defective product,Dispose,13
+53,20250324,937,1,11,1,59.98,Customer changed mind,Restock,29
+54,20250126,1064,1,34,1,172.85,Wrong item picked,Vendor Return,37
+55,20250404,2021,3,41,1,150.8,Late delivery,Restock,33
+56,20250416,1996,4,31,1,62.33,Late delivery,Restock,25
+57,20250302,913,3,48,1,162.0,Damaged in warehouse,Liquidate,27
+58,20250317,1004,3,47,1,22.02,Defective product,Vendor Return,19
+59,20250408,743,4,33,1,86.6,Late delivery,Dispose,17
+60,20250301,1657,3,17,1,158.89,Customer changed mind,Liquidate,9
+61,20250216,657,6,44,1,120.21,Defective product,Dispose,42
+62,20250408,797,2,35,1,215.85,Defective product,Restock,28
+63,20250304,991,4,35,1,199.97,Wrong item picked,Liquidate,34
+64,20250401,478,2,34,1,167.74,Defective product,Dispose,40
+65,20250418,861,1,41,1,141.89,Defective product,Liquidate,24
+66,20250117,389,3,24,1,45.36,Damaged in warehouse,Vendor Return,19
+67,20250123,1642,4,46,1,137.76,Late delivery,Liquidate,37
+68,20250125,1589,1,47,1,21.39,Defective product,Dispose,20
+69,20250120,777,2,43,1,192.04,Late delivery,Dispose,13
+70,20250205,1031,3,27,1,5.36,Customer changed mind,Liquidate,29
+71,20250320,1622,2,41,1,157.45,Late delivery,Restock,29
+72,20250313,989,5,46,1,137.95,Customer changed mind,Dispose,14
+73,20250330,1400,2,26,1,51.93,Defective product,Restock,24
+74,20250223,546,3,12,1,140.64,Wrong item picked,Restock,25
+75,20250217,1984,1,24,1,44.68,Wrong item picked,Restock,36
+76,20250319,1136,1,43,1,188.43,Wrong item picked,Restock,23
+77,20250307,2026,6,35,1,215.74,Customer changed mind,Restock,17
+78,20250201,266,6,27,1,4.67,Wrong item picked,Vendor Return,34
+79,20250311,1021,3,22,1,13.67,Late delivery,Liquidate,21
+80,20250419,2427,5,7,1,166.77,Late delivery,Vendor Return,32
+81,20250220,788,1,14,1,55.16,Wrong item picked,Vendor Return,26
+82,20250228,1659,4,37,1,46.22,Customer changed mind,Vendor Return,40
+83,20250318,558,5,48,1,172.06,Customer changed mind,Dispose,23
+84,20250406,760,5,18,1,67.31,Damaged in warehouse,Restock,24
+85,20250213,1149,4,31,1,68.25,Customer changed mind,Dispose,12
+86,20250410,2504,2,18,1,70.63,Damaged in warehouse,Restock,39
+87,20250302,1819,1,23,1,146.24,Late delivery,Vendor Return,24
+88,20250322,2626,1,35,1,212.09,Damaged in warehouse,Dispose,23
+89,20250119,2635,1,11,1,58.06,Wrong item picked,Restock,35
+90,20250320,371,2,47,1,23.01,Defective product,Vendor Return,18
+91,20250122,2409,5,44,1,132.4,Defective product,Dispose,9
+92,20250409,1692,6,21,1,109.67,Customer changed mind,Vendor Return,35
+93,20250119,653,1,40,1,80.08,Wrong item picked,Restock,29
+94,20250331,593,2,16,1,97.04,Customer changed mind,Vendor Return,29
+95,20250215,1718,3,21,1,109.65,Customer changed mind,Dispose,35
+96,20250303,69,3,21,1,107.85,Late delivery,Vendor Return,45
+97,20250202,2084,5,16,1,91.14,Wrong item picked,Restock,36
+98,20250227,235,1,45,1,80.34,Customer changed mind,Liquidate,34
+99,20250414,1868,3,5,1,94.18,Customer changed mind,Restock,16
+100,20250312,321,1,27,1,5.14,Damaged in warehouse,Restock,27
+101,20250319,462,4,12,1,134.72,Damaged in warehouse,Dispose,18
+102,20250302,1378,4,9,1,91.05,Damaged in warehouse,Vendor Return,12
+103,20250125,2173,1,31,1,67.67,Defective product,Restock,33
+104,20250116,2758,1,40,1,82.55,Customer changed mind,Dispose,40
+105,20250415,2347,2,32,1,96.49,Damaged in warehouse,Restock,13
+106,20250322,1373,1,18,1,75.38,Damaged in warehouse,Vendor Return,13
+107,20250311,1998,6,28,1,17.36,Damaged in warehouse,Liquidate,39
+108,20250323,274,6,31,1,70.71,Wrong item picked,Restock,45
+109,20250303,1571,3,17,1,157.08,Customer changed mind,Vendor Return,41
+110,20250222,1138,5,37,1,43.97,Wrong item picked,Restock,38
+111,20250328,2394,3,16,1,91.16,Defective product,Restock,45
+112,20250210,1500,4,8,1,76.73,Late delivery,Liquidate,29
+113,20250321,1435,3,23,1,166.81,Defective product,Liquidate,42
+114,20250227,2160,3,39,1,157.25,Wrong item picked,Liquidate,25
+115,20250413,2298,1,24,1,45.54,Defective product,Vendor Return,39
+116,20250111,2404,6,1,1,11.22,Customer changed mind,Dispose,16
+117,20250201,2303,6,22,1,11.96,Damaged in warehouse,Vendor Return,15
+118,20250301,1956,6,46,1,136.77,Late delivery,Dispose,44
+119,20250203,531,1,41,1,153.0,Defective product,Restock,27
+120,20250212,736,3,14,1,61.35,Customer changed mind,Vendor Return,10
+121,20250221,118,4,37,1,44.95,Defective product,Dispose,25
+122,20250125,627,3,15,1,32.52,Customer changed mind,Vendor Return,29
+123,20250123,1885,2,18,1,73.7,Customer changed mind,Restock,8
+124,20250407,2783,3,2,1,49.67,Late delivery,Vendor Return,37
+125,20250307,517,4,47,1,23.54,Defective product,Vendor Return,9
+126,20250224,881,4,12,1,131.79,Customer changed mind,Liquidate,14
+127,20250110,1941,3,27,1,4.73,Late delivery,Restock,32
+128,20250209,781,3,47,1,23.57,Defective product,Vendor Return,31
+129,20250308,319,2,9,1,103.31,Late delivery,Vendor Return,12
+130,20250201,508,6,26,1,54.31,Defective product,Restock,20
+131,20250308,1704,3,6,1,154.46,Wrong item picked,Restock,19
+132,20250301,2478,6,8,1,83.65,Customer changed mind,Dispose,39
+133,20250314,538,1,17,1,136.61,Damaged in warehouse,Dispose,44
+134,20250221,850,6,28,1,18.27,Defective product,Liquidate,27
+135,20250315,2452,4,12,1,125.41,Late delivery,Liquidate,39
+136,20250318,1740,4,48,1,153.56,Defective product,Restock,37
+137,20250110,289,1,31,1,63.57,Late delivery,Vendor Return,31
+138,20250313,2199,4,22,1,11.85,Defective product,Vendor Return,43
+139,20250116,1208,2,37,1,43.56,Customer changed mind,Liquidate,34
+140,20250209,1280,3,19,1,85.02,Wrong item picked,Dispose,11
+141,20250114,1942,3,25,1,98.17,Late delivery,Liquidate,16
+142,20250323,2076,3,20,1,82.84,Damaged in warehouse,Liquidate,27
+143,20250117,1758,6,21,1,111.8,Late delivery,Vendor Return,36
+144,20250323,634,6,22,1,11.83,Late delivery,Restock,34
+145,20250305,1105,3,21,1,114.8,Wrong item picked,Restock,17
+146,20250223,1207,2,18,1,71.1,Late delivery,Liquidate,45
+147,20250203,1753,3,14,1,57.14,Wrong item picked,Restock,30
+148,20250122,624,6,18,1,66.09,Late delivery,Dispose,21
+149,20250311,820,6,43,1,184.26,Defective product,Restock,39
+150,20250304,2456,1,42,1,51.09,Customer changed mind,Restock,19
+151,20250217,1633,5,36,1,54.99,Damaged in warehouse,Liquidate,45
+152,20250327,2301,6,31,1,63.69,Defective product,Restock,45
+153,20250304,442,6,2,1,54.84,Wrong item picked,Restock,14
+154,20250127,2564,6,15,1,34.1,Late delivery,Vendor Return,31
+155,20250316,2690,5,36,1,58.38,Damaged in warehouse,Liquidate,10
+156,20250122,1654,1,14,1,63.75,Customer changed mind,Dispose,42
+157,20250310,1134,5,41,1,157.4,Late delivery,Vendor Return,16
+158,20250302,1858,6,6,1,150.82,Damaged in warehouse,Vendor Return,24
+159,20250313,247,6,15,1,30.02,Customer changed mind,Dispose,38
+160,20250315,1172,6,41,1,142.73,Wrong item picked,Restock,10
+161,20250221,1717,2,40,1,86.97,Customer changed mind,Vendor Return,26
+162,20250404,89,4,14,1,62.69,Customer changed mind,Restock,10
+163,20250219,1951,2,11,1,56.44,Wrong item picked,Liquidate,34
+164,20250212,2293,4,45,1,74.18,Defective product,Restock,29
+165,20250418,1769,1,4,1,76.68,Damaged in warehouse,Vendor Return,44
+166,20250405,1144,6,39,1,147.15,Damaged in warehouse,Liquidate,31
+167,20250210,263,1,42,1,52.31,Defective product,Restock,22
+168,20250215,1485,3,14,1,54.85,Damaged in warehouse,Restock,40
+169,20250409,1294,6,24,1,47.31,Wrong item picked,Liquidate,16
+170,20250315,2283,5,36,1,59.79,Damaged in warehouse,Liquidate,44
+171,20250124,1663,3,24,1,46.22,Damaged in warehouse,Liquidate,13
+172,20250311,357,1,24,1,47.2,Late delivery,Vendor Return,16
+173,20250219,922,5,41,1,142.83,Damaged in warehouse,Liquidate,17
+174,20250209,2129,5,14,1,56.9,Wrong item picked,Restock,42
+175,20250311,501,3,30,1,84.15,Damaged in warehouse,Restock,14
+176,20250405,2555,6,41,1,154.07,Customer changed mind,Restock,41
+177,20250212,196,6,41,1,155.01,Customer changed mind,Vendor Return,30
+178,20250401,1683,5,21,1,103.3,Customer changed mind,Liquidate,36
+179,20250131,2234,3,13,1,31.56,Defective product,Restock,33
+180,20250315,2671,4,12,1,138.77,Customer changed mind,Restock,19
+181,20250308,1232,1,24,1,45.03,Customer changed mind,Liquidate,19
+182,20250316,2649,1,3,1,79.15,Customer changed mind,Vendor Return,26
+183,20250118,2522,3,8,1,83.04,Damaged in warehouse,Vendor Return,11
+184,20250123,718,1,40,1,78.71,Wrong item picked,Restock,44
+185,20250127,866,4,43,1,187.67,Wrong item picked,Liquidate,38
+186,20250115,64,3,12,1,142.87,Damaged in warehouse,Vendor Return,21
+187,20250129,1187,3,2,1,54.46,Damaged in warehouse,Vendor Return,29
+188,20250226,525,6,5,1,101.5,Defective product,Dispose,23
+189,20250226,1560,1,18,1,65.94,Defective product,Restock,9
+190,20250209,1263,2,38,1,15.69,Defective product,Vendor Return,14
+191,20250314,2133,4,40,1,84.11,Customer changed mind,Restock,16
+192,20250420,2610,4,44,1,134.44,Wrong item picked,Dispose,10
+193,20250418,2469,5,44,1,134.37,Late delivery,Restock,19
+194,20250321,84,3,39,1,139.02,Customer changed mind,Dispose,34
+195,20250318,2622,1,19,1,96.05,Late delivery,Liquidate,21
+196,20250326,1445,4,24,1,44.26,Late delivery,Liquidate,8
+197,20250328,2419,4,20,1,80.59,Damaged in warehouse,Dispose,15
+198,20250209,1070,4,42,1,51.79,Late delivery,Dispose,28
+199,20250224,2127,6,7,1,167.77,Damaged in warehouse,Vendor Return,14
+200,20250225,1410,1,16,1,96.76,Wrong item picked,Dispose,33
+201,20250131,2181,4,48,1,153.57,Late delivery,Restock,36
+202,20250124,2256,1,36,1,62.34,Late delivery,Vendor Return,11
+203,20250401,1093,6,2,1,53.31,Defective product,Restock,9
+204,20250310,1847,5,3,1,77.1,Late delivery,Restock,19
+205,20250317,1056,3,30,1,73.94,Damaged in warehouse,Restock,16
+206,20250212,514,1,7,1,165.44,Wrong item picked,Restock,25
+207,20250323,1582,1,44,1,128.73,Customer changed mind,Restock,37
+208,20250313,2596,3,22,1,13.23,Late delivery,Restock,16
+209,20250401,1473,6,6,1,161.92,Customer changed mind,Liquidate,13
+210,20250321,1863,5,19,1,89.95,Damaged in warehouse,Vendor Return,30
+211,20250222,87,5,2,1,49.36,Damaged in warehouse,Vendor Return,37
+212,20250326,506,3,41,1,156.42,Wrong item picked,Restock,21
+213,20250311,1157,6,7,1,173.38,Damaged in warehouse,Dispose,45
+214,20250303,1779,1,15,1,33.28,Defective product,Restock,21
+215,20250206,1495,2,38,1,16.2,Customer changed mind,Dispose,31
+216,20250129,461,3,38,1,16.26,Defective product,Liquidate,21
+217,20250326,1415,4,43,1,176.01,Damaged in warehouse,Restock,14
+218,20250204,2565,5,25,1,96.25,Late delivery,Vendor Return,21
+219,20250122,2157,3,36,1,54.76,Late delivery,Dispose,39
+220,20250313,1952,2,25,1,97.26,Damaged in warehouse,Restock,11
+221,20250119,898,2,38,1,15.94,Defective product,Restock,31
+222,20250304,1049,4,42,1,55.29,Defective product,Restock,32
+223,20250330,2769,1,25,1,93.54,Defective product,Vendor Return,41
+224,20250217,599,3,29,1,44.56,Damaged in warehouse,Vendor Return,39
+225,20250118,752,6,24,1,49.59,Late delivery,Restock,11
+226,20250320,2011,1,33,1,100.55,Damaged in warehouse,Dispose,39
+227,20250301,535,2,19,1,86.59,Defective product,Restock,11
+228,20250331,1305,5,6,1,148.99,Customer changed mind,Vendor Return,36
+229,20250116,1789,5,12,1,127.34,Defective product,Restock,45
+230,20250223,2064,1,19,1,94.95,Customer changed mind,Restock,42
+231,20250401,1258,5,27,1,4.99,Late delivery,Restock,13
+232,20250312,105,6,20,1,89.81,Damaged in warehouse,Dispose,32
+233,20250216,628,1,47,1,23.34,Damaged in warehouse,Vendor Return,14
+234,20250126,1610,1,2,1,50.62,Defective product,Liquidate,18
+235,20250217,214,6,37,1,49.08,Late delivery,Restock,40
+236,20250203,2373,6,43,1,186.3,Customer changed mind,Dispose,22
+237,20250223,92,5,10,1,135.35,Wrong item picked,Vendor Return,16
+238,20250216,927,3,5,1,100.5,Late delivery,Dispose,40
+239,20250215,134,4,14,1,63.53,Customer changed mind,Liquidate,33
+240,20250202,1132,1,34,1,180.15,Late delivery,Dispose,40
+241,20250407,1723,2,47,1,22.7,Defective product,Restock,30
+242,20250303,2313,5,27,1,4.66,Late delivery,Vendor Return,34
+243,20250206,1963,5,9,1,98.02,Defective product,Restock,42
+244,20250223,2302,5,20,1,86.3,Customer changed mind,Dispose,13
+245,20250202,2778,3,37,1,49.5,Customer changed mind,Dispose,22
+246,20250220,2158,5,31,1,67.43,Customer changed mind,Restock,25
+247,20250328,303,4,17,1,143.8,Late delivery,Dispose,18
+248,20250415,2444,1,4,1,74.12,Damaged in warehouse,Restock,13
+249,20250317,60,3,35,1,194.79,Customer changed mind,Vendor Return,37
+250,20250403,1518,3,47,1,23.25,Customer changed mind,Restock,18
+251,20250403,698,2,20,1,89.25,Customer changed mind,Restock,23
+252,20250212,528,2,6,1,143.74,Defective product,Restock,40
+253,20250226,2145,6,14,1,60.59,Late delivery,Restock,32
+254,20250206,1545,6,7,1,171.16,Customer changed mind,Liquidate,28
+255,20250302,1228,2,40,1,86.4,Defective product,Restock,22
+256,20250130,328,1,47,1,21.85,Damaged in warehouse,Vendor Return,39
+257,20250327,2545,2,30,1,74.11,Defective product,Dispose,12
+258,20250120,409,6,44,1,124.52,Customer changed mind,Liquidate,8
+259,20250308,2708,3,23,1,156.67,Customer changed mind,Vendor Return,14
+260,20250216,904,3,24,1,44.95,Wrong item picked,Restock,31
+261,20250318,2108,4,12,1,143.56,Defective product,Liquidate,20
+262,20250310,1385,1,18,1,71.15,Damaged in warehouse,Liquidate,44
+263,20250203,1750,4,46,1,143.58,Damaged in warehouse,Vendor Return,12
+264,20250114,592,5,42,1,56.61,Defective product,Liquidate,37
+265,20250320,22,5,31,1,62.18,Wrong item picked,Vendor Return,16
+266,20250322,1016,4,13,1,32.59,Late delivery,Liquidate,14
+267,20250131,2268,2,8,1,76.64,Wrong item picked,Liquidate,12
+268,20250320,717,4,2,1,54.75,Wrong item picked,Restock,17
+269,20250210,1079,5,10,1,127.72,Damaged in warehouse,Vendor Return,39
+270,20250120,591,3,23,1,167.83,Defective product,Restock,39
+271,20250222,96,4,39,1,146.57,Defective product,Dispose,18
+272,20250306,1338,6,7,1,163.43,Damaged in warehouse,Restock,19
+273,20250116,2152,5,21,1,104.59,Wrong item picked,Dispose,12
+274,20250131,2353,5,11,1,55.5,Customer changed mind,Liquidate,34
+275,20250131,1326,5,48,1,169.52,Wrong item picked,Dispose,42
+276,20250403,1340,1,9,1,100.63,Wrong item picked,Restock,36
+277,20250203,209,4,19,1,97.86,Late delivery,Dispose,40
+278,20250130,2790,5,30,1,77.62,Damaged in warehouse,Dispose,17
+279,20250307,654,6,30,1,81.92,Damaged in warehouse,Dispose,37
+280,20250412,2606,3,35,1,205.54,Late delivery,Vendor Return,9
+281,20250328,795,4,22,1,13.4,Defective product,Dispose,39
+282,20250306,571,4,39,1,143.43,Defective product,Liquidate,26
+283,20250222,2707,5,48,1,159.73,Wrong item picked,Dispose,25
+284,20250124,2072,5,14,1,60.6,Customer changed mind,Liquidate,26
+285,20250310,1782,4,2,1,53.0,Customer changed mind,Restock,35
+286,20250213,2016,6,32,1,91.98,Customer changed mind,Dispose,33
+287,20250222,2241,4,26,1,48.77,Late delivery,Restock,20
+288,20250310,697,2,35,1,199.67,Wrong item picked,Dispose,14
+289,20250223,877,3,44,1,123.33,Damaged in warehouse,Restock,9
+290,20250121,2134,1,6,1,150.42,Damaged in warehouse,Restock,16
+291,20250114,291,4,34,1,188.36,Damaged in warehouse,Restock,24
+292,20250122,169,6,17,1,155.03,Customer changed mind,Vendor Return,10
+293,20250324,32,2,45,1,75.15,Defective product,Liquidate,13
+294,20250317,483,3,1,1,10.56,Wrong item picked,Dispose,43
+295,20250221,889,2,21,1,116.03,Damaged in warehouse,Liquidate,10
+296,20250227,963,2,16,1,84.4,Late delivery,Restock,20
+297,20250214,1729,5,27,1,5.17,Late delivery,Restock,14
+298,20250311,242,2,8,1,84.84,Late delivery,Restock,37
+299,20250321,369,4,40,1,84.89,Customer changed mind,Restock,31
+300,20250406,2118,6,20,1,85.62,Wrong item picked,Liquidate,22
+301,20250205,1200,4,31,1,64.01,Late delivery,Vendor Return,41
+302,20250326,1562,3,2,1,52.32,Late delivery,Vendor Return,45
+303,20250401,2120,6,40,1,89.91,Wrong item picked,Restock,43
+304,20250329,891,5,27,1,4.86,Customer changed mind,Dispose,29
+305,20250310,161,2,31,1,70.77,Wrong item picked,Restock,35
+306,20250119,2308,4,30,1,81.69,Defective product,Restock,21
+307,20250404,294,1,9,1,96.55,Late delivery,Dispose,37
+308,20250131,393,3,20,1,89.35,Damaged in warehouse,Restock,19
+309,20250330,2159,2,27,1,5.15,Wrong item picked,Liquidate,34
+310,20250120,1585,2,2,1,54.55,Customer changed mind,Vendor Return,17
+311,20250408,1317,2,12,1,143.62,Wrong item picked,Dispose,13
+312,20250126,2593,1,3,1,80.34,Customer changed mind,Restock,9
+313,20250301,221,4,24,1,48.7,Damaged in warehouse,Restock,30
+314,20250214,2747,2,24,1,46.85,Late delivery,Restock,41
+315,20250324,652,1,48,1,166.29,Defective product,Dispose,39
+316,20250329,763,5,6,1,163.91,Customer changed mind,Dispose,21
+317,20250330,230,5,5,1,97.98,Late delivery,Restock,20
+318,20250415,1432,4,43,1,173.41,Customer changed mind,Restock,20
+319,20250407,2612,5,23,1,148.14,Wrong item picked,Restock,10
+320,20250319,1957,6,38,1,15.82,Late delivery,Restock,34
